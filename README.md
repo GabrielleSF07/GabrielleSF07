@@ -1,11 +1,10 @@
-
 <div align="center">
 
 # Gabrielle Souza Felix
 
-### Desenvolvedora Front-end | React • Next.js • Vue.js
+### Desenvolvedora Full Stack | C# • .NET • ASP.NET • Vue.js • React • TypeScript
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=DA70D6&center=true&vCenter=true&width=550&lines=Desenvolvedora+Front-end" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=DA70D6&center=true&vCenter=true&width=550&lines=Desenvolvedora+Full+Stack;Back-end+%7C+C%23+e+.NET;Front-end+%7C+Vue.js+e+React" alt="Typing SVG" />
 
 </div>
 
@@ -13,14 +12,17 @@
 
 ## Sobre mim
 
-Sou **Desenvolvedora Front-end**, formada como Técnica em Desenvolvimento de Sistemas pelo **Senac** e atualmente cursando **Análise e Desenvolvimento de Sistemas na UNIP**.
+Sou **Desenvolvedora Full Stack**, formada como Técnica em Desenvolvimento de Sistemas pelo **Senac** e atualmente cursando **Análise e Desenvolvimento de Sistemas na UNIP**.
 
 Atuo no **Tribunal de Contas do Município de São Paulo (TCM-SP)**, contribuindo para o desenvolvimento e evolução de aplicações web com Vue.js.
 
-Também trabalho como **Desenvolvedora Web Freelancer**, criando sites institucionais, landing pages e interfaces responsivas, sempre buscando unir tecnologia, design e experiência do usuário.
+Possuo experiência em desenvolvimento Front-end e atualmente estou aprofundando meus conhecimentos em desenvolvimento Back-end com **C#, .NET e ASP.NET**, com foco na construção de APIs REST, integração com bancos de dados e boas práticas de engenharia de software.
+
+Também atuo como **Desenvolvedora Web Freelancer**, desenvolvendo sites institucionais, landing pages e interfaces responsivas.
 
 - **Atualmente:** Desenvolvedora Front-end no TCM-SP e Freelancer.
-- **Interesses:** Engenharia de Software e Desenvolvimento Web.
+- **Estudando:** C#, .NET e ASP.NET.
+- **Interesses:** Desenvolvimento Back-end, Full Stack e Engenharia de Software.
 - **Localização:** São Paulo, Brasil.
 - **Formação:** Análise e Desenvolvimento de Sistemas — UNIP.
 
@@ -30,17 +32,22 @@ Também trabalho como **Desenvolvedora Web Freelancer**, criando sites instituci
 
 <div align="center">
 
+### Back-end
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,python,hibernate&theme=dark" />
+
+
 ### Front-end
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,bootstrap,tailwind&theme=dark" />
 
-### Back-end & Banco de Dados
+### Banco de Dados
 
-<img src="https://skillicons.dev/icons?i=java,python,spring,mysql,hibernate&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
 ### Ferramentas
 
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,idea,postman&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,visualstudio,idea,postman&theme=dark" />
 
 </div>
 
